@@ -54,3 +54,11 @@ notes:
 - 无新增安装；工作树干净，HEAD 未变。coder 首次 mktemp 曾在系统临时目录创建一个空目录，已立即删除；随后所有测试临时内容均在指定 TMPDIR，无剩余目录外产物。
 - 未启动真实 Chrome，未实测默认端点实际附加或 Chrome 缺席时的连接失败路径；这些流程未修改，无 UI 改动。
 - 移至 ready/，供 owner 确认；本次未合并 main、未打 tag、未发布。
+
+## factory · 2026-11-30 15:32
+已合入 `main`，合并提交 `7c51f852c0bae4798bc8a97dda07538ce6d2b76e`。
+审查 head `700607909a5ab856caa56b0a8861e5d4e3062af1` 已包含在该合并中。
+未打 tag。
+无关联的开放 issue/PR，无需关闭。
+未删除分支 `factory/FT29-bb-daemon-debugger-url-default`。
+移至 `done/`。
