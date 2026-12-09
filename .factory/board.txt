@@ -1,7 +1,7 @@
 go-bb-browser - factory board
 =============================
-Nothing at your gates | 0 with the agent | 26 done | 24 sent back
-Drawn Nov 30, 15:32 | https://github.com/coinpost/go-bb-browser
+Nothing at your gates | 0 with the agent | 27 done | 24 sent back
+Drawn Dec 9, 09:51 | https://github.com/coinpost/go-bb-browser
 
 BACKLOG (0)                                 never built
     Nothing here
@@ -15,12 +15,13 @@ REVIEW (0)                                  avg stay 2h
 READY (0)                                   avg stay 5h
     Nothing here
 
-DONE (26)
-    FT29    1m  bb-daemon --debugger-url 默认值 127.0.0.1:9222
-    FT6     5d  run帮助布尔参数与选项终止符兼容
-    FT3     5d  创建在途关停收尾与唯一释放记账 (round 2)
-    FT2     5d  生命周期事件溢出重同步与优雅关停次序
-    ... 22 more in .factory/done/
+DONE (27)
+    FT21    1m  [P3] 短 tab id 在后缀碰撞时取决于登记顺序，重启后同一短 id 会指
+                向另一个 tab
+    FT29    8d  bb-daemon --debugger-url 默认值 127.0.0.1:9222
+    FT6    13d  run帮助布尔参数与选项终止符兼容
+    FT3    13d  创建在途关停收尾与唯一释放记账 (round 2)
+    ... 23 more in .factory/done/
 
 * waits for you. [!] a stage that holds one.
 Each item's thread is its file in .factory/<folder>/.
