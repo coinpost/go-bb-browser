@@ -89,3 +89,6 @@ owner 最新要求：
 > 对 go-bb-browser FT28 改成移除短 id 的支持，以后只用长 id
 
 按 owner 决定已从 new/ 移至 stop/：停止短 ID 碰撞修复，不继续修复轮次、不合并此分支。FT28 改为全链路移除短 ID 支持、仅用完整 CDP target ID。既有审查记录保留作为身份固定和过期拒绝的参考；停止 FT21 不代表可以跳过 FT28 的完整身份锁、审计、续期及恢复安全边界。
+
+## factory · 2026-12-09 10:49
+FT21 已由 owner 停止（2026-11-22 09:46：短 ID 碰撞问题不必再处理，改为全链路移除短 ID 支持）。其要修的短 ID 碰撞路径已按 owner 决定由 FT28 移除短 ID 支持取代，FT28 已合入 `main` 并移到 `done/`，FT21 分支 `factory/FT21-stable-tab-alias-collisions` 不复用。此文件移入 `done/` 归档，不代表已合并或已发布；分支与提交保留不动。
